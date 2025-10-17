@@ -15,13 +15,11 @@
 - [Installation Guide](Installation)
 - [Module Documentation](Modules)
 - [Usage Tutorial](Usage)
-- [GTK3 to GTK4 Migration](GTK4-Migration)
-- [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
 
 ## Project Information
 
-**Original Author**: Thorsten Becker (thwbecker@post.harvard.edu)
+**Author**: Thorsten Becker (thwbecker@post.harvard.edu)
 **License**: GNU General Public License v2
 
 ## Reference
